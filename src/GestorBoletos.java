@@ -56,4 +56,12 @@ public class GestorBoletos {
                 " | Pasajero: " + nombre +
                 " | Total: $" + nuevaVenta.calcular_total_pagado() + "\n";
     }
+    public Ruta[] getRutasDisponibles() {
+        return rutasDisponibles;
+    }
+
+    // Permite acceder al historial de ventas
+    public Queue<Venta> getHistorialVentas() {
+        return historialVentas;
+    }
 }
