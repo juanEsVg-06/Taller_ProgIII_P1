@@ -54,7 +54,7 @@ public class GestorBoletos {
         return "Ruta: " + rutaSeleccionada.getDestino() +
                 " | Boletos: " + cantidad +
                 " | Pasajero: " + nombre +
-                " | Total: $" + nuevaVenta.calcular_total_pagado() + "\n";
+                " | Total: $" + String.format("%.2f", nuevaVenta.calcular_total_pagado()) + "\n";
     }
     public Ruta[] getRutasDisponibles() {
         return rutasDisponibles;

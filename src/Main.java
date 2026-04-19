@@ -141,7 +141,7 @@ public class Main extends JFrame {
         for (Venta v : gestor.getHistorialVentas()) {
             totalRecaudado += v.calcular_total_pagado();
         }
-        lblTotalRecaudado.setText("Total recaudado: $" + totalRecaudado);
+        lblTotalRecaudado.setText("Total recaudado: $" + String.format("%.2f", totalRecaudado));
     }
 
     public static void main(String[] args) {
